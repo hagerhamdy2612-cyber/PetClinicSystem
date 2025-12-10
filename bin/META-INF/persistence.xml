@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="http://java.sun.com/xml/ns/persistence"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  version="2.0">
+  
+    <persistence-unit name="PetClinicPU">
+        <provider>com.objectdb.jpa.Provider</provider>
+        
+        <class>com.clinic.entity.Pet</class>
+        <class>com.clinic.entity.Owner</class>
+        <class>com.clinic.entity.Vet</class>
+        
+        <properties>
+            <property name="javax.persistence.jdbc.url" value="clinic.odb"/>
+            <property name="javax.persistence.jdbc.user" value="admin"/>
+            <property name="javax.persistence.jdbc.password" value="admin"/>
+        </properties>
+    </persistence-unit>
+    
+</persistence>
